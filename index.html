@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced To-Do List</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body id="body">
+
+  <div class="container">
+
+    <div class="top-section">
+      <div>
+        <h1>To-Do List 🚀</h1>
+        <p>Stay productive and organized</p>
+      </div>
+
+      <button id="themeToggle">🌙 Dark Mode</button>
+    </div>
+
+    <div class="task-form glass">
+
+      <div class="grid-box">
+        <input type="text" id="taskInput" placeholder="Enter your task..." />
+
+        <input type="date" id="dueDate" />
+
+        <select id="priority">
+          <option value="Low">🟢 Low Priority</option>
+          <option value="Medium">🟡 Medium Priority</option>
+          <option value="High">🔴 High Priority</option>
+        </select>
+
+        <input type="text" id="category" placeholder="Category (Study, Work...)" />
+      </div>
+
+      <button class="add-btn" onclick="addTask()">
+        ➕ Add Task
+      </button>
+    </div>
+
+    <div class="search-filter">
+      <input type="text" id="searchInput" placeholder="🔍 Search tasks..." />
+
+      <select id="filter">
+        <option value="all">All Tasks</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+        <option value="high">High Priority</option>
+        <option value="medium">Medium Priority</option>
+        <option value="low">Low Priority</option>
+      </select>
+    </div>
+
+    <div id="taskContainer"></div>
+     <div id="emptyState" class="hidden empty-state">
+      <img src="https://cdn-icons-png.flaticon.com/512/4076/4076549.png" />
+      <h2>No Tasks Yet!</h2>
+      <p>Add tasks and start being productive ✨</p>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
